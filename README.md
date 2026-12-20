@@ -1,6 +1,6 @@
 # k-business-refund
 
-K1893 · 退款分摊 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1893 · 退款分摊 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 幂等累计退款分摊控制，强制已退总额加本次退款不超过原实付金额且同一 refund_id 绝不重复退款。
 
@@ -11,7 +11,7 @@ K1893 · 退款分摊 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import business_refund;`：
 
 ```sh
-k add kense-labs/k-business-refund --version "^0.1.0"
+k add kense-labs/k-business-refund --version "^0.1.1"
 k lock
 k audit
 ```
