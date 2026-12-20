@@ -1,0 +1,8 @@
+{
+  "scope": "幂等累计退款分摊控制，强制已退总额加本次退款不超过原实付金额且同一 refund_id 绝不重复退款。",
+  "domain": "退款 ID 重放、余额边界与超额退款共 16 组退款分摊验证。",
+  "mutant": [
+    "    if state.refunded_total + amount > state.paid_total {",
+    "    if amount > state.paid_total {"
+  ]
+}
