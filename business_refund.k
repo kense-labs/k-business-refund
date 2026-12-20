@@ -1,7 +1,7 @@
 namespace business_refund;
 
 import std;
-import .internal.core;
+import .internal.business_refund_core;
 
 struct RefundLedger {
     paid_total:     i64     = 0,
@@ -27,7 +27,7 @@ fn allocate_refund(state: RefundLedger&, refund_id: i64, amount: i64) -> RefundO
     if refund_id <= 0 || amount <= 0 || state.count >= 16 {
         return RefundOutcome { ok: false, rc: 1, remaining_refundable: state.paid_total - state.refunded_total };
     }
-    if core::has_ref(state.refund_ids[..], state.count, refund_id) {
+    if business_refund_core::has_ref(state.refund_ids[..], state.count, refund_id) {
         return RefundOutcome { ok: false, rc: 2, remaining_refundable: state.paid_total - state.refunded_total };
     }
     if state.refunded_total + amount > state.paid_total {

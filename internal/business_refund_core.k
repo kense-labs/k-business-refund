@@ -1,4 +1,4 @@
-namespace core;
+namespace business_refund_core;
 
 import std;
 
